@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>XUNA 徐娜 — Portfolio</title>
+<meta name="description" content="XUNA (徐娜), painter. Glitched Eden, Moonlit Wilderness, Lost Path, Echoes of Vitality. 2022–2026.">
+<style>
+:root{--bg:#0c161f;--fg:#e8e6df;--ac:#93aca9;--mu:#8d9aa0;--ff:"Cormorant Garamond","Noto Serif SC","Songti SC",STSong,SimSun,Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:#0c161f;color:#e8e6df;font:17px/1.85 var(--ff);-webkit-font-smoothing:antialiased}
+body.zh .e,body.en .z{display:none}
+a{color:inherit}
+nav{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:14px 20px;font-size:13px;letter-spacing:.16em;text-transform:uppercase;mix-blend-mode:difference;color:#fff}
+nav div{display:flex;gap:18px;flex-wrap:wrap;justify-content:flex-end}
+nav a{text-decoration:none}nav button{background:none;border:0;color:inherit;font:inherit;letter-spacing:inherit;cursor:pointer}
+.s{background:var(--bg);color:var(--fg);padding:96px 22px;position:relative;overflow:hidden}
+.w{max-width:1100px;margin:0 auto}
+.ink{--bg:#0c161f;--fg:#e8e6df;--ac:#93aca9}
+.pain{--bg:#190c0d;--fg:#efe3df;--ac:#d0504f}
+.moon{--bg:#0a2238;--fg:#dfe8e6;--ac:#6fb0be}
+.lost{--bg:#f1ecdc;--fg:#3b3637;--ac:#6d7771}
+.vit{--bg:#e4e6d2;--fg:#34404a;--ac:#5f8f99}
+.about{--bg:#ebe8db;--fg:#2b3234;--ac:#6d7771}
+.k{font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--ac)}
+h1{font-weight:300;font-size:clamp(64px,19vw,190px);line-height:.9;letter-spacing:.04em}
+h2{font-weight:300;font-size:clamp(32px,7vw,64px);line-height:1.15;margin:10px 0 6px}
+h3{font-weight:400;font-size:20px;margin:0 0 8px}
+p{max-width:62ch;margin:0 0 1em}
+.sm{font-size:14px;color:var(--ac);letter-spacing:.04em}
+#home{min-height:100vh;display:flex;flex-direction:column;justify-content:flex-end;padding:0 22px 48px;background:linear-gradient(180deg,rgba(12,22,31,.15),#0c161f 92%),url(images/hero.jpg) center/cover #0c161f}
+#home .zh1{font-size:clamp(22px,5vw,38px);letter-spacing:.5em;margin:14px 0 26px;font-weight:300}
+#home p{color:#c9d3d0;font-style:italic}
+.grid{display:grid;gap:34px 22px;grid-template-columns:repeat(2,1fr);margin-top:34px}
+.grid.t{grid-template-columns:repeat(2,1fr);gap:26px 14px}
+@media(min-width:760px){.grid{grid-template-columns:repeat(3,1fr)}.grid.t{grid-template-columns:repeat(4,1fr)}.two{columns:2;column-gap:48px}}
+figure{position:relative;cursor:zoom-in}
+figure img{position:relative;z-index:1;display:block;width:100%;height:auto;background:color-mix(in srgb,var(--ac) 30%,transparent);min-height:120px;transition:transform .6s}
+figure::before{content:"";position:absolute;inset:0;background:var(--i) center/cover;opacity:0;transition:.6s;filter:blur(2px)}
+figure:hover::before{opacity:.4;transform:translate(10px,-8px)}
+figure:hover img{transform:translate(-3px,2px)}
+figcaption{font-size:13px;line-height:1.5;margin-top:8px;color:var(--ac)}
+figcaption b{font-weight:400;color:var(--fg);display:block}
+.moon::after{content:"";position:absolute;inset:0;pointer-events:none;mix-blend-mode:screen;background:radial-gradient(circle 240px at var(--mx,50%) var(--my,12%),rgba(223,232,230,.16),transparent 70%)}
+.rv{opacity:0;transform:translateY(22px);transition:1s}.rv.on{opacity:1;transform:none}
+.ex li{list-style:none;font-size:15px;line-height:1.6;margin:0 0 7px}
+.ex h3{margin-top:22px}
+blockquote{border-left:1px solid var(--ac);padding-left:16px;margin:24px 0}
+.cta a{display:block;font-size:clamp(20px,5vw,34px);font-weight:300;border-bottom:1px solid #3a4a52;padding:14px 0;text-decoration:none}
+#lb{position:fixed;inset:0;z-index:50;background:rgba(8,12,16,.96);display:none;flex-direction:column;align-items:center;justify-content:center;padding:20px;color:#e8e6df}
+#lb.on{display:flex}#lb img{max-width:100%;max-height:74vh;object-fit:contain}
+#lb p{margin:14px 0 0;text-align:center;font-size:14px}
+#lb button{position:absolute;background:none;border:0;color:#fff;font-size:34px;padding:14px;cursor:pointer}
+</style>
+</head>
+<body class="en">
+<nav><a href="#home">XUNA 徐娜</a><div>
+<a href="#works"><span class="e">Works</span><span class="z">精选</span></a>
+<a href="#projects"><span class="e">Projects</span><span class="z">项目</span></a>
+<a href="#about"><span class="e">About</span><span class="z">关于</span></a>
+<a href="#contact"><span class="e">Contact</span><span class="z">联系</span></a>
+<button id="lg">EN / 中</button></div></nav>
+
+<header id="home">
+<p class="k">Portfolio 2022–2026</p>
+<h1>XUNA</h1>
+<div class="zh1">徐 娜</div>
+<p><span class="e">Painting in the space between reality and memory.</span><span class="z">在现实与记忆之间作画。</span></p>
+</header>
+
+<section id="works" class="s ink"><div class="w">
+<p class="k"><span class="e">Selected Works</span><span class="z">精选作品</span></p>
+<h2><span class="e">Ten paintings, four bodies of work</span><span class="z">十件作品，四组创作</span></h2>
+<div class="grid" id="sel"></div>
+</div></section>
+
+<section id="projects" class="s ink"><div class="w">
+<p class="k"><span class="e">Projects</span><span class="z">系列项目</span></p>
+<h2>Glitched Eden <span class="z">故障伊甸</span></h2>
+<p class="sm">2026 — <span class="e">ongoing</span><span class="z">长期项目</span></p>
+<p class="e">Having grown up amid constant relocation, I believe many people and places long vanished have never truly departed; they persist in the present as fragments, dreams and afterimages. Glitched Eden is a realm suspended between reality and memory. “Glitch” is not technical malfunction but the fractures, shifts and recombinations of memory over time. “Eden” is stripped of myth: the personal homeland one once possessed yet can never revisit. My concern is not nostalgia, but this question: when loss becomes constant, how do we rediscover belonging and meaning?</p>
+<p class="z">我成长于不断迁徙的环境中，许多已经消失的人与地方并没有真正离开，他们以碎片、梦境和残影的形式持续存在于当下。《故障伊甸》是一个介于现实与记忆之间的世界。“故障”并非技术层面的损坏，而是记忆在时间流动中的断裂、偏移与重组；“伊甸”不是神话，它象征个体曾经拥有却无法返回的归属之地。我关心的不是怀旧，而是当失去成为生命的常态，人如何重新找到归属与意义。</p>
+</div></section>
+<div id="series"></div>
+
+<section id="about" class="s about"><div class="w">
+<p class="k"><span class="e">About</span><span class="z">艺术家</span></p>
+<h2>XUNA <span class="z">徐娜</span> <span class="sm">b. 2000</span></h2>
+<div class="two">
+<p class="e">XUNA (NANA) is a painter based in Guiyang, China. Her work magnifies the details of everyday life, taking inner emotion as its point of entry and seeking an equilibrium between the figurative and the abstract. Fragmented pictorial elements hold a personal set of emotional symbols, and the canvas becomes an archive of loose inner intuition. She regards “Spiritual Ripples” as the source of her work: paintings as extensions of the inner world, in which viewers also see their own understanding of the world.</p>
+<p class="z">徐娜（NANA），画家，现居贵阳。她从生活的细节里放大自己的视角，以自身情感为切入点，在具象与抽象之间寻找平衡，在画面的碎片中置入一系列情感符号，构建自己的心灵图腾。她将“精神涟漪”视为灵感来源，画面是内心世界的延伸，观者看作品时，也在看自己与自我对世界的认知。</p>
+<blockquote><span class="e">“A skillful balance between figuration and abstraction.”<br><span class="sm">— Dr. Li Meiru, Wuhan University, 2024</span></span><span class="z">“具象与抽象之间巧妙的平衡。”<br><span class="sm">— 李美如，武汉大学文艺学博士，2024</span></span></blockquote>
+</div>
+<div class="two ex">
+<h3><span class="e">Education</span><span class="z">教育</span></h3>
+<ul><li>2022–2025 · MFA Oil Painting, Guizhou Minzu University <span class="z">· 贵州民族大学 油画 硕士</span></li>
+<li>2018–2022 · BFA Fine Arts (Oil Painting), Guizhou Minzu University <span class="z">· 美术学 油画系 本科</span></li></ul>
+<h3><span class="e">Solo Exhibition</span><span class="z">个展</span></h3>
+<ul><li>2024 · <i>Echoes of Vitality</i> <span class="z">《生之响往》</span>, Art Enclave · Liujianli, Suzhou</li></ul>
+<h3><span class="e">Projects &amp; Commissions</span><span class="z">个人项目</span></h3>
+<ul><li>2026 · Paper Haus, Shenzhen — <span class="e">artist collaboration</span><span class="z">艺术家联名</span></li>
+<li>2026 · <span class="e">Lisu bird-and-flower wall calendar, Yunnan</span><span class="z">傈僳族花鸟历挂历设计，云南</span></li>
+<li>2025 · <span class="e">Album cover for Ma Zi, Guiyang</span><span class="z">吗子音乐专辑封面，贵阳</span></li>
+<li>2024 · <span class="e">Film poster, <i>Bian Po</i>, Russia</span><span class="z">电影《变婆》海报，俄罗斯</span></li>
+<li>2024 · <span class="e">Art Enclave artist residency, Suzhou</span><span class="z">艺术飞地艺术家驻留，苏州</span></li></ul>
+<h3><span class="e">Selected Group Exhibitions</span><span class="z">部分群展</span></h3>
+<ul><li>2026 · <span class="e">Art Xiamen; Suzhou Contemporary Art Fair</span><span class="z">艺术厦门博览会；苏州当代艺术博览会</span></li>
+<li>2025 · <span class="e">Guizhou Minzu University Graduation Show; <i>Stranded</i>, Wuju Contemporary Art Center</span><span class="z">贵州民族大学毕业展；《搁浅》，五巨当代艺术中心</span></li>
+<li>2024 · <span class="e"><i>City and Things</i>, Wuju; <i>青绿映象</i>, Su Art Museum</span><span class="z">《城与事》五巨当代艺术中心；《青绿映象》溯美术馆</span></li>
+<li>2023 · <span class="e">Shandong Art Museum; Wuhan, Ee-She Bookstore</span><span class="z">山东美术馆；武汉鹅社书店艺术馆</span></li></ul>
+</div>
+</div></section>
+
+<section id="contact" class="s ink"><div class="w cta">
+<p class="k"><span class="e">Contact</span><span class="z">联系</span></p>
+<h2><span class="e">For exhibitions, collaborations and enquiries</span><span class="z">展览、合作与咨询</span></h2>
+<a href="mailto:naxu53682@gmail.com">naxu53682@gmail.com</a>
+<a href="https://instagram.com/ooollnana" target="_blank" rel="noopener">Instagram · @ooollnana</a>
+<a href="#contact">小红书 · XXH9862</a>
+<p class="sm" style="margin-top:40px">© 2026 XUNA 徐娜</p>
+</div></section>
+
+<div id="lb"><button id="x" style="top:0;right:0">×</button><button id="pv" style="left:0">‹</button><button id="nx" style="right:0">›</button><img alt=""><p></p></div>
+
+<script>
+const O={oc:['Oil on canvas','布面油画'],mm:['Mixed media on canvas','布面综合材料'],ac:['Acrylic on canvas','布面丙烯'],wc:['Watercolor on paper','纸本水彩'],in:['Installation','装置作品']};
+const A=[];
+function it(f,z,e,m,s,y){A.push({f,z,e,m,s,y})}
+['60x80','60x80','40x50','40x50','40x50','40x50'].forEach((s,i)=>it('moon-'+(i+1),`《月光照亮的原野NO.${i+1}》`,`Moonlit Wilderness No.${i+1}`,'ac',s+' cm',2026));
+it('pain-1','《我对痛的第一次回应NO.1》','My First Response to Pain No.1','mm','60x80 cm',2026);
+it('pain-2','《我对痛的第一次回应NO.2》','My First Response to Pain No.2','mm','60x80 cm',2026);
+for(let i=1;i<=21;i++){let n=i<=15?i:i-1,sub={15:['-应无所住','Abiding Nowhere'],16:['-脉搏共振','Pulse Resonance']}[i],big=i>=15;
+ it('lost-'+String(i).padStart(2,0),`《迷途NO.${n}${sub?sub[0]:''}》`,`Lost Path No.${n}${sub?' — '+sub[1]:''}`,'wc',big?'8k, 54x38 cm':'16k',2025)}
+[['','','oc','130x160',2023],['','','mm','130x160',2023],['-我即宇宙','I Am the Universe','mm','130x160',2023],['','','oc','80x100',2023],['','','oc','80x100',2023],['','','oc','100x100',2024],['-失焦视点','Out-of-Focus Perspective','oc','90x120',2024],['-我深爱的1800个瞬间','The 1,800 Moments I Love Deeply','oc','160x220',2023],['-给你一路盛开的鲜花','Flowers Blooming All the Way for You','oc','20x20',2024],['-搁浅','Stranded','oc','130x160',2024],['','','mm','60x80',2024],['-冥想曲','Meditation','oc','60x80',2024],['-走入蔚蓝之前','Before Walking into the Blue','oc','130x160',2024],['-Viva la vida','Viva la vida','oc','130x160',2026]]
+.forEach((v,i)=>it('vit-'+String(i+1).padStart(2,0),`《生之响往NO.${i+1}${v[0]}》`,`Echoes of Vitality No.${i+1}${v[1]?' — '+v[1]:''}`,v[2],v[3]+' cm',v[4]));
+it('day','《一天》','One Day','oc','30x40 cm',2025);
+['inst-1','inst-2','inst-3','inst-4','inst-5','inst-6'].forEach(f=>it(f,'《为什么所有人都觉得是鸟失去了自由》','Why Does Everyone Think It Is the Bird That Lost Its Freedom','in',(f=='inst-1'?'':'')+'dimensions variable / 尺寸可变',2024));
+const by=f=>A.findIndex(a=>a.f==f),R=(a,b)=>A.slice(by(a),by(b)+1);
+const b=(e,z)=>`<span class="e">${e}</span><span class="z">${z}</span>`;
+const fig=(a,k)=>{const i=A.indexOf(a);return `<figure data-i="${i}" style="--i:url(images/${a.f}.jpg)"><img loading="lazy" src="images/${a.f}.jpg" alt="${a.e}" onerror="this.style.visibility='hidden'"><figcaption><b>${b(a.e,a.z)}</b>${b(O[a.m][0],O[a.m][1])} · ${a.s} · ${a.y}</figcaption></figure>`};
+const S=[
+{c:'pain',n:'I',t:['My First Response to Pain','我对痛的第一次回应'],y:'2026',g:R('pain-1','pain-2'),
+ e:'Pain here is not emotional expression but a perceptual trace left by displaced trauma. The series treats it as a memory mechanism still running, and answers it immediately through painting. Images no longer narrate or represent; they record the fractured state of perception as material and texture come into being. It is not an explanation of pain, but a visual record of how trauma persists inside the structure of memory.',
+ z:'“痛”并非情绪表达，而是过去创伤在时间中错位后留下的感知痕迹。本系列将“痛”视为一种仍在运行的记忆机制，并通过绘画进行即时回应。图像不再用于叙事或再现，而是在材料与肌理的生成过程中，记录感知发生时的断裂状态。该系列不是对“痛”的解释，而是对创伤在记忆结构中持续存在方式的一次视觉记录。'},
+{c:'moon',n:'II',t:['Moonlit Wilderness','月光照亮的原野'],y:'2026',g:R('moon-1','moon-6'),
+ e:'Moonlit Wilderness takes memory, personal experience and spiritual space as its threads, asking how an individual re-recognizes the self as time flows, and how looking back on past experience can build an emotional bond with the real world.<br><br>Moonlight, wilderness and keys serve as the medium of a visual narrative. Moonlight is a natural light source and also a way memory appears: it does not restore the past directly, but lets experiences that are slowly receding re-enter the present in a hazy, indirect and subjective way. The wilderness points to an open spiritual space. It holds childhood experience, emotional memory and the traces left by migration, and it is also a metaphor for the continuing search for freedom, belonging and an inner place to dwell.<br><br>The artist does not try to narrate memory in a linear way. Through the interweaving of color, space and imagery, real experience, subconscious feeling and emotional fragments become a visual field of personal character. Blue, green, white and purple form an atmosphere between reality and dream, a subtle tension among calm, solitude, melancholy and vitality.<br><br>The series ultimately points to a continuing dialogue between self and time. Memory does not refer only to a vanished past; it takes part in forming the present self, and is a way of understanding the world and confirming one&rsquo;s own existence. The moonlit wilderness is therefore both a spiritual place of memory and a metaphor for searching, staying and setting out again.',
+ z:'《月光照亮的原野》以记忆、自我经验与精神空间为线索，试图探讨个体如何在时间的流动中重新辨认自身，以及如何通过对过往经验的回望，建立与现实世界之间的情感联系。<br><br>作品将月光、原野、钥匙等意象作为视觉叙事的媒介。月光既是一种自然光源，也象征着记忆的显现方式——它并不直接还原过去，而是以朦胧、间接且带有主观性的方式，使那些逐渐远去的经验重新进入当下。原野则指向一种开放的精神空间，既承载着童年经验、情感记忆与迁徙留下的痕迹，也隐喻着个体对自由、归属及内在栖居之所的持续寻找。<br><br>在创作中，艺术家并不试图对记忆进行线性的叙述，而是通过色彩、空间与意象的交织，将现实经验、潜意识感受与情感片段转化为具有个人属性的视觉场域。画面中的蓝、绿、白与紫构成了介于现实与梦境之间的视觉氛围，使作品在宁静、孤独、忧郁与生命感之间形成微妙的张力。<br><br>这一系列最终指向一种关于自我与时间的持续对话：记忆并非单纯指向已经消逝的过去，它也参与着当下自我的形成，并构成个体理解世界、确认自身存在的方式。月光照亮的原野，因此既是一个关于记忆的精神场所，也是一个关于寻找、停留与重新出发的隐喻。'},
+{c:'lost',n:'',t:['Lost Path','迷途'],y:'2025',g:R('lost-01','lost-21'),
+ e:'Made in 2025 during a period of spiritual self-exile, these watercolors arise entirely from subconscious outburst. They abandon deliberate composition and narrative logic, and follow the chaotic, free flow of the inner mind. Rather than simulating external reality, they release hidden emotions, fragmented thoughts and unconscious energy: an impromptu monologue exploring the inner wilderness of the soul.',
+ z:'《迷途》创作于2025年，是一段自我放逐期诞生的水彩组画。整套作品完全源于潜意识的自然迸发，摒弃刻意的构图与叙事逻辑，跟随内心混沌、自由的精神流动而生。作品不复刻现实表象，而是释放内在隐匿的情绪、碎片思绪与无意识能量，是向内窥探心灵旷野的即兴式艺术独白。'},
+{c:'vit',n:'',t:['Echoes of Vitality','生之响往'],y:'2023 — 2026',g:R('vit-01','day'),
+ e:'The series centers on the subjective agency of feminine emotion and primal life force. It looks for the most sincere moments of a life and the subtle, continuous exchange of energy between self and world. Painting becomes an inward expedition that faces life’s disorder, transience and uncertainty, and within it the fleeting instant and the unbroken current of continuity.',
+ z:'本系列以女性情感的主体性与原生生命力为核心创作命题，聚焦个体生命历程中最真挚、最动人的经验瞬间，捕捉人与世界、个体与外界之间微妙且持续的能量互换关系。以绘画为媒介，直面生命与生俱来的无序、无常与不确定性，同时捕捉藏匿于混沌之下，生命转瞬即逝的瞬间性，以及生生不息的连续性。'},
+{c:'ink',n:'',t:['Why Does Everyone Think It Is the Bird That Lost Its Freedom','为什么所有人都觉得是鸟失去了自由'],y:'2024',g:R('inst-1','inst-6'),e:'',z:''}];
+document.getElementById('series').innerHTML=S.map(s=>`<section class="s ${s.c} sr"><div class="w rv"><p class="k">${s.n?b('Glitched Eden · System '+s.n,'故障伊甸 · 系统 '+s.n):b(s.c=='ink'?'Installation':'Series',s.c=='ink'?'装置':'系列')}</p><h2>${b(s.t[0],s.t[1])}</h2><p class="sm">${s.y}</p>${s.e?`<p class="e">${s.e}</p><p class="z">${s.z}</p>`:''}<div class="grid ${s.g.length>7?'t':''}">${s.g.map(fig).join('')}</div></div></section>`).join('');
+document.getElementById('sel').innerHTML=['pain-2','moon-2','moon-5','lost-01','lost-15','lost-18','vit-03','vit-08','vit-14','moon-3'].map(f=>fig(A[by(f)])).join('');
+const lb=document.getElementById('lb'),im=lb.querySelector('img'),cp=lb.querySelector('p');let cur=0;
+function show(i){cur=(i+A.length)%A.length;const a=A[cur];im.src='images/'+a.f+'.jpg';cp.innerHTML=b(a.e,a.z)+'<br>'+b(O[a.m][0],O[a.m][1])+' · '+a.s+' · '+a.y;lb.classList.add('on')}
+document.body.addEventListener('click',e=>{const f=e.target.closest('figure');if(f)show(+f.dataset.i)});
+x.onclick=()=>lb.classList.remove('on');pv.onclick=()=>show(cur-1);nx.onclick=()=>show(cur+1);
+addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key=='Escape')x.click();if(e.key=='ArrowLeft')pv.click();if(e.key=='ArrowRight')nx.click()});
+let zh=(navigator.language||'').startsWith('zh');
+function setL(){document.body.className=zh?'zh':'en';document.documentElement.lang=zh?'zh':'en'}setL();lg.onclick=()=>{zh=!zh;setL()};
+document.querySelectorAll('.moon').forEach(m=>{const mv=e=>{const p=e.touches?e.touches[0]:e,r=m.getBoundingClientRect();m.style.setProperty('--mx',p.clientX-r.left+'px');m.style.setProperty('--my',p.clientY-r.top+'px')};m.addEventListener('pointermove',mv);m.addEventListener('touchmove',mv,{passive:true})});
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('on')),{threshold:.08});document.querySelectorAll('.rv').forEach(n=>io.observe(n));
+</script>
+</body>
+</html>
